@@ -75,3 +75,11 @@ print(f"Year:{year}, month:{month}, day:{day}")
 
 text1 = "Year:{},month:{},day:{}.".format(year,month,day)
 print(text1)
+
+text5 = "16.12.2026"
+text6 = text5.split(".")
+print(f"Year: {text6[2]}, month: {text6[1]}, day: {text6[0]}")
+
+date = '16.12.2026'
+day, month, year = date.split('.')
+print(f"Year: {year}, month: {month}, day: {date}")
